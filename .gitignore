@@ -1,0 +1,20 @@
+# Private runtime data
+config.local.json
+config.json
+.env
+.env.*
+data/
+logs/
+*.log
+
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp

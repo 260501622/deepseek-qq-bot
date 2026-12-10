@@ -1,0 +1,59 @@
+{
+  "name": "@local/deepseek-qq-bot",
+  "version": "1.0.0",
+  "description": "A self-hosted QQ bot that reads messages and replies through the DeepSeek API, with an optional DeepSeek Harness (DSH) plugin entry.",
+  "type": "module",
+  "main": "dsh/index.js",
+  "exports": {
+    ".": "./dsh/index.js",
+    "./standalone": "./src/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "deepseek-qq-bot": "./src/index.mjs"
+  },
+  "files": [
+    "src/",
+    "dsh/",
+    "docs/",
+    "cordis.patch.yml",
+    "config.example.json",
+    "README.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.mjs",
+    "check": "node src/index.mjs --check",
+    "dry-run": "node src/index.mjs --dry-run",
+    "test": "node --test test/*.test.mjs",
+    "test:watch": "node --test --watch test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/260501622/deepseek-qq-bot.git"
+  },
+  "homepage": "https://github.com/260501622/deepseek-qq-bot#readme",
+  "bugs": {
+    "url": "https://github.com/260501622/deepseek-qq-bot/issues"
+  },
+  "keywords": [
+    "qq",
+    "onebot",
+    "napcat",
+    "deepseek",
+    "chatbot",
+    "dsh",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

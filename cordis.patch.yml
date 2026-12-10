@@ -1,0 +1,11 @@
+# DSH bundle patch. The bundle can be installed with the DSH plugin manager:
+#   plugin_manager action=install_bundle target=<absolute path to this directory>
+#
+# Keep real credentials in config.local.json (gitignored), never in this patch.
+- insert:
+    - id: deepseek-qq-bot
+      name: "@local/deepseek-qq-bot"
+      config:
+        configPath: "./config.local.json"
+        autoStart: true
+        tools: true

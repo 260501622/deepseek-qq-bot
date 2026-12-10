@@ -1,0 +1,62 @@
+{
+  "onebot": {
+    "baseUrl": "http://127.0.0.1:3000",
+    "wsUrl": "",
+    "token": "replace-with-your-onebot-token",
+    "selfId": "1234567890",
+    "requestTimeoutMs": 15000
+  },
+  "deepseek": {
+    "baseUrl": "https://api.deepseek.com",
+    "apiKey": "",
+    "model": "deepseek-chat",
+    "temperature": 1,
+    "maxTokens": 1024,
+    "timeoutMs": 90000,
+    "maxRetries": 2
+  },
+  "access": {
+    "privateMode": "allowlist",
+    "privateUserIds": [
+      "10001"
+    ],
+    "groupMode": "allowlist",
+    "groupIds": [],
+    "groupTrigger": "at_or_prefix",
+    "prefixes": [
+      "/ai ",
+      "小助手 "
+    ],
+    "ownerIds": [
+      "10001"
+    ]
+  },
+  "reply": {
+    "enabled": true,
+    "debounceMs": 900,
+    "cooldownMs": 1500,
+    "ratePerMinute": 10,
+    "maxConcurrency": 2,
+    "maxChars": 1200,
+    "contextMessages": 24,
+    "contextChars": 12000,
+    "historyOnStart": true,
+    "historyCount": 30,
+    "historyMaxAgeMinutes": 30,
+    "replyMaxAgeMinutes": 5,
+    "replyToQuote": false,
+    "sendErrorNotice": false
+  },
+  "storage": {
+    "dir": "./data",
+    "inboxMaxMb": 20,
+    "inboxMemoryItems": 500
+  },
+  "bot": {
+    "name": "小助手",
+    "ownerName": "主人",
+    "timezone": "Asia/Shanghai",
+    "systemPrompt": ""
+  },
+  "logLevel": "info"
+}
